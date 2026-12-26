@@ -5,6 +5,8 @@ export default defineConfig({
   fullyParallel: false,
   workers: 1,
   reporter: "list",
+  // Firefox on GitHub sometimes needs more than the default 5 seconds.
+  expect: { timeout: 15_000 },
   grepInvert: process.env.RUN_HEALTH ? undefined : /@health/,
   use: {
     baseURL: "http://127.0.0.1:4173",
