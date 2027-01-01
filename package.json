@@ -19,7 +19,7 @@
     "@duckdb/duckdb-wasm": "1.32.0",
     "leaflet": "^1.9.4",
     "vega": "6.4.3",
-    "vega-embed": "7.5.0",
+    "vega-embed": "8.0.0",
     "vega-lite": "6.5.0"
   },
   "devDependencies": {
